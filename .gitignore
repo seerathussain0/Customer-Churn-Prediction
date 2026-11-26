@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.history/
+.ipynb_checkpoints/
+.virtual_documents/
+.vscode/
+.env
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
