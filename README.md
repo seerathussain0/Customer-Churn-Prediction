@@ -12,6 +12,10 @@ The project combines data science, predictive
 modeling, and an interactive Streamlit dashboard
 to support customer retention strategies.
 
+## Live Application
+
+[Launch Customer Churn Predictor](YOUR_LIVE_APP_URL)
+
 ## Business Objective
 
 Identify customers who may discontinue their
