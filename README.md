@@ -14,7 +14,7 @@ to support customer retention strategies.
 
 ## Live Application
 
-[Launch Customer Churn Predictor](YOUR_LIVE_APP_URL)
+[Launch Customer Churn Predictor](https://customer-churn-prediction-attx8hjqnsbzxsowezpehv.streamlit.app/)
 
 ## Business Objective
 
